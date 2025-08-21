@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact — Coach Ben</title>
+  <meta name="description" content="Contact Coach Ben Tamrat for online coaching.">
+  
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css" />
+<script defer src="assets/js/script.js"></script>
+
+</head>
+<body>
+  
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="dot"></span>
+      <span class="brand-text">Coach Ben</span>
+    </a>
+    <nav class="nav-links"><a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="transformations.html" class="nav-link">Transformations</a><a href="contact.html" class="nav-link active">Contact</a></nav>
+    <div class="nav-cta">
+      <button class="btn btn-ghost" id="themeToggle" aria-label="Toggle theme">🌗</button>
+      <a class="btn btn-primary" href="contact.html">Work With Me</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">☰</button>
+  </div>
+</header>
+
+  <main class="section">
+    <div class="container grid grid-2">
+      <form id="contactForm" class="card" novalidate>
+        <h1 class="section-title" style="margin:0;">Work With Ben</h1>
+        <p class="section-sub">Fill this form and Ben will reach out via email.</p>
+        <label for="name">Name</label>
+        <input id="name" name="name" placeholder="Your full name" required />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Your goals, timeline, and any questions…" required></textarea>
+        <button class="btn btn-primary" type="submit">Send</button>
+        <p id="formNote" class="muted" aria-live="polite"></p>
+      </form>
+      <aside class="card">
+        <h3>Direct Contacts</h3>
+        <div class="list">
+          <div><strong>Email:</strong> <a href="mailto:binny2274@gmail.com">binny2274@gmail.com</a></div>
+          <div><strong>Instagram:</strong> <a href="https://instagram.com/bentamrat" target="_blank" rel="noopener">@bentamrat</a></div>
+          <div><strong>YouTube:</strong> <a href="https://youtu.be/PtQuVMZWxeM?si=u-6zeyllkBdpvfu3" target="_blank" rel="noopener">Latest video</a></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  
+<footer class="site-footer">
+  <div class="container">
+    <div class="socials">
+      <a href="https://instagram.com/bentamrat" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://youtu.be/PtQuVMZWxeM?si=u-6zeyllkBdpvfu3" target="_blank" rel="noopener">YouTube</a>
+      <a href="mailto:binny2274@gmail.com">Email</a>
+    </div>
+    <div>© <span id="year"></span> Ben Tamrat — All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
